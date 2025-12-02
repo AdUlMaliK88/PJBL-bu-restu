@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Info Pariwisata Bali</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ 
+    <nav>
+        <div class="logo">Info Bali</div>
+        <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#kategori">Kategori</a></li>
+            <li><a href="#favorit">Favorit</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+            <li><a href="#login">Login</a></li>
+        </ul>
+    </nav>
+
+    <section id="beranda" class="hero">
+        <div class="hero-text">
+            <h1>Info Pariwisata Bali</h1>
+            <p>Temukan keindahan alam, budaya, dan pariwisata menarik di Pulau Dewata.</p>
+            <button onclick="window.location='#kategori'">Jelajahi Sekarang</button>
+        </div>
+
+<body>
+
+    <div class="image-container">
+        <img class="responsive-image" 
+             src="WhatsApp Image 2025-12-02 at 12.53.59_297fe5ac.jpg" 
+             alt="Sawah terasering hijau disinari matahari pagi, dengan pohon kelapa dan kabut di lembah.">
+    </div>
+
+</body>
+
+
+
+    </section>
+
+    <section id="kategori" class="section">
+        <h2>Kategori Wisata di Bali</h2>
+
+        <div class="top-filter">
+            <input type="text" id="search" placeholder="Cari Wisata...">
+            <select id="selectKategori">
+                <option value="all">Pilih Kategori</option>
+                <option value="pantai">Pantai</option>
+                <option value="gunung">Gunung</option>
+                <option value="budaya">Budaya</option>
+            </select>
+        </div>
+
+        <div id="wisataContainer" class="grid">
+            <div class="card">
+                <img src="https://i.ibb.co/4V0bmQw/kuta.jpg">
+                <p>Pantai Kuta</p>
+                <button>Detail</button>
+
+        </div>
+    </section>
+
+   
+    <section id="favorit" class="section">
+        <h2>Favorit Saya</h2>
+        <div id="favContainer" class="fav-box"></div>
+    </section>
+
+
+   <section id="kontak" class="section">
+    <h2>Kontak Kami</h2>
+    <div class="kontak-box">
+        <p>
+            Punya pertanyaan seputar wisata Bali?<br>
+            Tim kami siap membantu memberikan informasi terbaik.
+        </p>
+
+        <p>
+            Alamat Kantor : Jalan Raya Ubud No. 27, Gianyar, Bali <br>
+            Telepon : +62 895-6301-97144 <br>
+            Email : support@infowisatabali.com <br>
+            Instagram : @infowisatabali
+        </p>
+    </div>
+    <p class="footer">© 2025 Info Pariwisata Bali | Abdul Malik</p>
+</section>
+  
+    <section id="login" class="section">
+        <h2>Login Pengguna</h2>
+        <div class="login-box">
+        <input type="text" id="regUser" placeholder="Buat Username">
+        <input type="password" id="regPass" placeholder="Buat Password">
+        <button class="btn-log" onclick="register()">Daftar</button>
+
+         <p style="text-align:center; margin-top:10px;">
+            Sudah punya akun? <a href="a" onclick="showLogin()">Login</a>
+        </p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
